@@ -2,7 +2,7 @@ export const playerData = {
   name: "Ruzain", 
   job: "Backend Developer", 
   level: 22,
-  xp: 71688,
+  xp: 72188,
   maxXp: 113905,
 };
 export const playerPersonality = {
